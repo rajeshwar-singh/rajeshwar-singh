@@ -9,7 +9,7 @@
 
 # 🚀 About Me
 
-Java Backend Developer with **3+ years of experience** building scalable backend systems, REST APIs, and cloud-native microservices using **Java**, **Spring Boot**, and modern backend technologies.
+Java Backend Developer with **3.5+ years of experience** building scalable backend systems, REST APIs, and cloud-native microservices using **Java**, **Spring Boot**, and modern backend technologies.
 
 Currently working at **GlobalLogic Inc.**, contributing to enterprise backend systems and AI-powered applications involving **Spring AI**, **RAG (Retrieval-Augmented Generation)**, **Google Gemini**, and distributed architectures.
 
@@ -117,7 +117,7 @@ https://github.com/rajeshwar-singh/VoiceBasedEmailSystem
 
 # 💼 Professional Experience
 
-## GlobalLogic Inc. | Associate Software Engineer
+## GlobalLogic Inc. | Software Engineer
 📍 Gurgaon, Haryana | May 2025 – Present
 
 - Developing scalable RESTful APIs and enterprise backend systems using Spring Boot
